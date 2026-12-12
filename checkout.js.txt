@@ -1,0 +1,6 @@
+function calculateTotal(subtotal, deliveryFee) {
+  const total = subtotal + deliveryFee;
+  return total;
+}
+
+module.exports = { calculateTotal };

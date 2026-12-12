@@ -1,0 +1,7 @@
+const test = require('node:test');
+const assert = require('node:assert');
+const { calculateTotal } = require('./checkout.js');
+
+test('calculates basic order total', () => {
+  assert.strictEqual(calculateTotal(20, 5), 25);
+});
